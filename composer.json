@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-mail-demo",
   "description": "Demo of symfony-mail: sample mails to fill the development mailbox",
-  "version": "2.0.58",
+  "version": "2.0.59",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -19,7 +19,7 @@
     "php": ">=8.5",
     "wexample/symfony-design-system": ">=61.0.0",
     "wexample/symfony-helpers": ">=20.0.0",
-    "wexample/symfony-loader": ">=37.0.0",
+    "wexample/symfony-loader": ">=38.0.0",
     "wexample/symfony-mail": ">=5.0.0",
     "wexample/symfony-mail-ds": ">=2.2.3"
   },
