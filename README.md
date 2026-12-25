@@ -1,6 +1,6 @@
 # symfony-mail-demo
 
-Version: 2.0.62
+Version: 3.0.0
 
 Demo of symfony-mail: sample mails to fill the development mailbox
 
