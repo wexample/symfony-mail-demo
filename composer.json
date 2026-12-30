@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-mail-demo",
   "description": "Demo of symfony-mail: sample mails to fill the development mailbox",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "type": "library",
   "license": "MIT",
   "autoload": {
